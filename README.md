@@ -2,7 +2,7 @@
 
 给 Codex 等智能体使用的演示文稿 Skill。根据你上传的视觉参考和内容材料设计页面，先做 HTML 预览，再导出并核对可编辑的 PPTX。
 
-[更新公告](CHANGELOG.md)
+[更新公告](CHANGELOG.md) · [English](README.en.md)
 
 ## 安装
 
